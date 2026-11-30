@@ -1,0 +1,4 @@
+.qa-deps/
+.qa/
+tools/verify.py
+tools/prepare-media.py

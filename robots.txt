@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freeeroamtvbrasil.github.io/mil-official-website/sitemap.xml

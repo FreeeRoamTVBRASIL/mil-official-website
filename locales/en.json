@@ -1,0 +1,80 @@
+{
+  "nav": [
+    "The game",
+    "Modes",
+    "Arsenal",
+    "Gallery"
+  ],
+  "download": "Download for Android",
+  "status": "In development",
+  "hero": [
+    "Enter the",
+    "operation.",
+    "Scout the terrain, find your gear and survive the operation. A military FPS by Freeroam Entertainment.",
+    "Explore the game"
+  ],
+  "heroAlt": "Fighters parachuting over Skull Island",
+  "place": "Skull Island · Aerial insertion",
+  "about": [
+    "The game",
+    "Survival means moving.",
+    "Parachute in, search for weapons and equipment, and use the terrain to pick your fights. Explore on foot or in vehicles, equip armor plates and spend match cash at buy stations."
+  ],
+  "modes": [
+    "Game modes",
+    "Choose the operation.",
+    "Loading artwork"
+  ],
+  "modeNames": [
+    "Perk — Battle Royale",
+    "Skull Island — Resurgence",
+    "Perk — Night Loot"
+  ],
+  "modeText": [
+    "Explore an open battlefield, assemble your gear and stay inside the combat zone as you face opponents.",
+    "A compact military island of rooftops, corridors and close-range fights. Land, resupply and move between positions.",
+    "Collect cash and survive zombie hordes in a ten-minute nighttime operation."
+  ],
+  "arsenal": [
+    "Gameplay and arsenal",
+    "From drop to firefight.",
+    "Cross the map using tactical sprint, slides and climbing. Change position to make the most of each weapon’s optics, range and rhythm.",
+    "Precision rifle in the Weapons Lab",
+    "Red-dot rifle in the Weapons Lab"
+  ],
+  "gallery": [
+    "Gallery",
+    "Inside the operation.",
+    "Enlarge image",
+    "Previous image",
+    "Next image",
+    "Close gallery"
+  ],
+  "photos": [
+    "Headquarters firefight",
+    "GM6 in the Weapons Lab",
+    "FR (P06) in the Weapons Lab",
+    "Aerial view of Skull Island",
+    "Interior structure on Skull Island",
+    "Freefall over Skull Island",
+    "Skull Island operation"
+  ],
+  "community": [
+    "Development and community",
+    "Follow MIL.",
+    "Watch gameplay and follow the project’s progress on the Freeroam Entertainment channel.",
+    "Watch on YouTube"
+  ],
+  "android": [
+    "Android edition",
+    "Get ready for the operation.",
+    "MIL is in development for PC and being prepared for Android. A public Android APK is not available yet.",
+    "Coming soon",
+    "The official APK is available to download."
+  ],
+  "footer": "A project in development by Freeroam Entertainment.",
+  "menu": "Menu",
+  "language": "Language",
+  "skip": "Skip to content",
+  "description": "Explore PROJECT MIL, a military FPS by Freeroam Entertainment in development for PC and Android. See the modes, weapons and real gameplay captures."
+}

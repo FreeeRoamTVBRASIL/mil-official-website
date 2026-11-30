@@ -1,0 +1,80 @@
+{
+  "nav": [
+    "El juego",
+    "Modos",
+    "Arsenal",
+    "Galería"
+  ],
+  "download": "Descargar para Android",
+  "status": "En desarrollo",
+  "hero": [
+    "Entra en la",
+    "operación.",
+    "Explora el terreno, consigue equipo y sobrevive a la operación. Un FPS militar de Freeroam Entertainment.",
+    "Conoce el juego"
+  ],
+  "heroAlt": "Combatientes descendiendo en paracaídas sobre Skull Island",
+  "place": "Skull Island · Inserción aérea",
+  "about": [
+    "El juego",
+    "Sobrevivir exige moverse.",
+    "Lánzate en paracaídas, busca armas y equipo y aprovecha el terreno para elegir tus enfrentamientos. Explora a pie o en vehículos, equípate con placas y gasta el dinero de la partida en estaciones de compra."
+  ],
+  "modes": [
+    "Modos de juego",
+    "Elige la operación.",
+    "Arte de carga"
+  ],
+  "modeNames": [
+    "Perk — Battle Royale",
+    "Skull Island — Resurgimiento",
+    "Perk — Saqueo nocturno"
+  ],
+  "modeText": [
+    "Explora un campo de batalla abierto, reúne tu equipo y mantente dentro de la zona de combate mientras te enfrentas a tus adversarios.",
+    "Una isla militar compacta de azoteas, corredores y combates cercanos. Aterriza, reabastécete y cambia de posición.",
+    "Recoge dinero y sobrevive a las hordas de zombis durante una operación nocturna de diez minutos."
+  ],
+  "arsenal": [
+    "Jugabilidad y arsenal",
+    "Del salto al combate.",
+    "Cruza el mapa con esprint táctico, deslizamientos y escalada. Cambia de posición para aprovechar la óptica, el alcance y el ritmo de cada arma.",
+    "Fusil de precisión en el laboratorio",
+    "Fusil con mira de punto rojo en el laboratorio"
+  ],
+  "gallery": [
+    "Galería",
+    "Dentro de la operación.",
+    "Ampliar imagen",
+    "Imagen anterior",
+    "Imagen siguiente",
+    "Cerrar galería"
+  ],
+  "photos": [
+    "Combate en Headquarters",
+    "GM6 en el laboratorio",
+    "FR (P06) en el laboratorio",
+    "Vista aérea de Skull Island",
+    "Estructura interior de Skull Island",
+    "Caída libre sobre Skull Island",
+    "Operación en Skull Island"
+  ],
+  "community": [
+    "Desarrollo y comunidad",
+    "Sigue a MIL.",
+    "Mira partidas y sigue la evolución del proyecto en el canal de Freeroam Entertainment.",
+    "Ver en YouTube"
+  ],
+  "android": [
+    "Versión para Android",
+    "Prepárate para la operación.",
+    "MIL está en desarrollo para PC y en preparación para Android. Aún no hay un APK público para Android.",
+    "Próximamente",
+    "El APK oficial ya está disponible para descargar."
+  ],
+  "footer": "Proyecto en desarrollo de Freeroam Entertainment.",
+  "menu": "Menú",
+  "language": "Idioma",
+  "skip": "Saltar al contenido",
+  "description": "Descubre PROJECT MIL, un FPS militar de Freeroam Entertainment en desarrollo para PC y Android. Conoce los modos, el arsenal y las capturas reales."
+}
