@@ -13,6 +13,8 @@ if (apkUrl && placeholder) {
       placeholder.replaceWith(link);
       const copy = document.querySelector('[data-apk-copy]');
       copy.textContent = copy.dataset.ready;
+      document.querySelector('.header-android small')?.remove();
+      document.querySelector('.header-android > span')?.remove();
     }
   } catch {}
 }
