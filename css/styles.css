@@ -126,3 +126,92 @@ h1{font-size:clamp(2.42rem,8.8vw,4.7rem);max-width:14ch;line-height:.96;margin-t
   .hero>img{height:24rem;object-position:54% 90%}
   .hero::after{height:24rem;background:linear-gradient(0deg,#101310 0%,#101310d9 18%,#10131054 55%,#10131012)}
 }
+
+/* Editorial layout: photographed surfaces, hard cuts and the MIL brand palette. */
+@font-face{font-family:"Barlow Condensed";src:url("../assets/fonts/barlow-condensed-latin-700.woff2") format("woff2");font-style:normal;font-weight:700 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--title:"Barlow Condensed","Arial Narrow","Microsoft YaHei UI",sans-serif;--bg:#101410;--panel:#171c17;--green:#a2e57b;--carbon:#101610;--olive:#5d7453}
+[hidden]{display:none!important}
+html{scroll-padding-top:5rem}
+.site-header{background:#111611;border-bottom-color:#507047}
+.header-layout{min-height:4.4rem}
+.header-layout .brand img{width:5.05rem}
+.desktop-nav a{font-weight:650}
+.header-actions select,.mobile-nav summary{border-color:#435341;background:#1b241b}
+.hero{border-bottom:1px solid #3b5036;overflow:clip}
+.hero-content{position:relative}
+.hero-mark{position:relative}
+.hero-mark span{letter-spacing:.25em}
+.hero h1{letter-spacing:.018em;text-wrap:initial}
+.hero p{font-size:1.045rem}
+.hero-caption{border-top-color:#496044;border-bottom:0;color:#d3dfcc}
+.hero-caption .wrap{min-height:1.6rem}
+.section{padding-block:3.7rem}
+h2{font-size:clamp(2.6rem,7vw,5.25rem);line-height:.95;letter-spacing:.01em}
+.kicker{display:flex;align-items:center;gap:.7rem;color:#b4e6a3}
+.kicker::before{content:"";width:.85rem;height:.12rem;background:var(--green);transform:skew(-30deg)}
+.about{position:relative}
+.about .section-copy{max-width:35rem}
+.about figure{border:0;padding:0;position:relative}
+.about figure img{aspect-ratio:16/10;clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%)}
+.about figcaption{border-bottom-color:#566b4f}
+.mode-section{background:#171e17;background-image:repeating-linear-gradient(125deg,transparent 0 55px,#aee69708 56px 57px,transparent 58px 115px)}
+.mode-picker{display:grid;gap:1px;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1.3rem;border:1px solid #435641;background:#435641}
+.mode-picker button{min-height:58px;padding:.55rem .35rem;border:0;color:#e1e9dd;background:#151b15;line-height:1.12;font:700 clamp(1rem,2.15vw,1.3rem)/1.05 var(--title);text-transform:uppercase}
+.mode-picker button[aria-pressed="true"]{background:#a2e57b;color:#101810}
+.mode-picker button:hover:not([aria-pressed="true"]){background:#263526}
+.mode-list{grid-template-columns:1fr;margin-top:0}
+.mode-list .mode{display:grid;grid-template-columns:1fr;border:1px solid #435641;border-top:0;background:#111811}
+.mode-list .mode figure{border:0}
+.mode-list .mode div{padding:1.15rem}
+.mode-list .mode h3{font-size:clamp(1.9rem,4vw,3.15rem)}
+.mode-list .mode p{margin-top:.7rem}
+.mode-list .mode img{aspect-ratio:16/9}
+.weapons{gap:1px;background:#50624a;border:1px solid #50624a}
+.weapons figure{position:relative;background:#121813}
+.weapons img{aspect-ratio:4/3}
+.weapons figcaption{border:0;padding:1rem}
+.weapons figcaption strong{font-size:2.15rem;letter-spacing:.035em}
+.gallery-section{background:#151b15}
+.gallery figure:first-child img{aspect-ratio:16/10}
+.community{position:relative;overflow:hidden;background:#101610;border-top:1px solid #435541}
+.community-layout{display:grid;grid-template-columns:1fr;align-items:center}
+.operator-portrait{min-height:16rem;position:relative;isolation:isolate;overflow:hidden;background:#151e14}
+.operator-portrait img{width:100%;height:clamp(16rem,80vw,28rem);object-fit:cover;object-position:50% 32%}
+.operator-portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101610 0%,transparent 46%);pointer-events:none}
+.community-copy{padding:0 0 2.85rem;position:relative;z-index:1;margin-top:-2.25rem}
+.community-copy>p:not(.kicker){max-width:33rem;color:var(--muted)}
+.community-copy .button{border-color:var(--green);color:#ebf6e8}
+.android{background:#0c130d}
+.android-content{display:grid;gap:1.4rem;align-items:center}
+.menu-art{overflow:hidden;border:1px solid #3f553a;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.menu-art img{aspect-ratio:16/9}
+.footer .brand img{width:4.65rem}
+@media(max-width:52.99rem){
+  .hero{min-height:35rem}
+  .hero>img{height:23rem;object-position:54% 84%}
+  .hero::after{height:23rem;background:linear-gradient(0deg,#101410 0%,#101410c4 13%,#10141025 54%,transparent)}
+  .hero-content{padding-top:10.5rem}
+  .hero h1{font-size:clamp(2.8rem,11vw,4.1rem)}
+}
+@media(min-width:53rem){
+  .section{padding-block:5.4rem}
+  .hero{min-height:min(48rem,84svh)}
+  .hero>img{object-position:62% 84%}
+  .hero::after{background:linear-gradient(101deg,#101610 0%,#101610 31%,#101610b8 39%,#10161024 65%,transparent 100%),linear-gradient(0deg,#101610e0,transparent 48%)}
+  .hero h1{font-size:clamp(4.25rem,7.2vw,7.1rem)}
+  .hero-content{padding:4.85rem 0 3.1rem}
+  .hero-mark img{width:clamp(13rem,20vw,19.75rem)}
+  .hero-caption .wrap{min-height:2rem}
+  .about{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(2rem,6vw,5rem)}
+  .mode-list .mode{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center}
+  .mode-list .mode div{padding:clamp(1.5rem,4vw,3.4rem)}
+  .mode-picker button{min-height:63px}
+  .weapons img{aspect-ratio:16/10}
+  .gallery figure:first-child img{aspect-ratio:1.34}
+  .community-layout{grid-template-columns:.84fr 1.16fr;gap:clamp(2rem,6vw,6rem)}
+  .operator-portrait{clip-path:polygon(0 0,100% 0,calc(100% - 64px) 100%,0 100%)}
+  .operator-portrait img{height:clamp(24rem,34vw,34rem);object-position:center 30%}
+  .operator-portrait::after{background:linear-gradient(90deg,transparent 71%,#101610 100%)}
+  .community-copy{margin:0;padding:3rem 0}
+  .android-content{grid-template-columns:1fr 1.03fr;gap:clamp(1.5rem,4vw,4rem)}
+}

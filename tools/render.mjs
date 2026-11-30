@@ -30,8 +30,9 @@ for (const lang of Object.keys(languages)) {
   const community = '<a class="button secondary" href="'+e(youtube)+'">'+e(t.community[3])+'</a>';
   const lines = t.modeNames.map((name,i) => {
     const cover = p+'assets/images/'+modes[i]+'-'+lang+'.webp';
-    return '<article class="mode"><figure><button type="button" class="zoom" data-full="'+cover+'" data-title="'+e(name)+'" aria-label="'+e(t.gallery[2]+': '+name)+'"><img src="'+cover+'" width="1280" height="720" loading="lazy" decoding="async" alt="'+e(t.modes[2]+': '+name)+'"></button></figure><div><h3>'+e(name)+'</h3><p>'+e(t.modeText[i])+'</p></div></article>';
+    return '<article class="mode" id="brief-'+i+'"><figure><button type="button" class="zoom" data-full="'+cover+'" data-title="'+e(name)+'" aria-label="'+e(t.gallery[2]+': '+name)+'"><img src="'+cover+'" width="1280" height="720" loading="lazy" decoding="async" alt="'+e(t.modes[2]+': '+name)+'"></button></figure><div><h3>'+e(name)+'</h3><p>'+e(t.modeText[i])+'</p></div></article>';
   }).join('');
+  const modePicker = t.modeNames.map((name,i) => '<button type="button" data-mode="'+i+'" aria-controls="brief-'+i+'" aria-pressed="'+(i===0)+'">'+e(name)+'</button>').join('');
   const gallery = t.photos.map((name,i) => '<figure><button type="button" class="zoom" data-gallery data-full="'+p+'assets/images/'+(i+1)+'-'+(i>=5?1920:1280)+'.webp" data-title="'+e(name)+'" aria-label="'+e(t.gallery[2]+': '+name)+'">'+image(i+1,name,'(min-width: 980px) 31vw, (min-width: 580px) 48vw, 94vw')+'</button><figcaption>'+e(name)+'</figcaption></figure>').join('');
   const metadata = base ? '<link rel="canonical" href="'+e(absolute(permalink(lang)))+'">'+Object.keys(languages).map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+e(absolute(permalink(code)))+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+e(absolute(''))+'"><meta property="og:url" content="'+e(absolute(permalink(lang)))+'">' : '';
   const share = base ? absolute('assets/images/share.jpg') : p+'assets/images/share.jpg';
@@ -79,15 +80,14 @@ ${image(6,t.photos[5],'100vw',true)}
 </section>
 <section class="wrap section about" id="game"><div class="section-copy"><p class="kicker">${e(t.about[0])}</p><h2>${e(t.about[1])}</h2><p>${e(t.about[2])}</p></div>
 <figure>${image(1,t.photos[0],'(min-width: 850px) 60vw, 100vw')}<figcaption>${e(t.photos[0])}</figcaption></figure></section>
-<section class="mode-section" id="modes"><div class="wrap section"><p class="kicker">${e(t.modes[0])}</p><h2>${e(t.modes[1])}</h2><div class="mode-list">${lines}</div></div></section>
+<section class="mode-section" id="modes"><div class="wrap section"><p class="kicker">${e(t.modes[0])}</p><h2>${e(t.modes[1])}</h2><div class="mode-picker" hidden>${modePicker}</div><div class="mode-list">${lines}</div></div></section>
 <section class="wrap section" id="arsenal"><div class="section-copy"><p class="kicker">${e(t.arsenal[0])}</p><h2>${e(t.arsenal[1])}</h2><p>${e(t.arsenal[2])}</p></div><div class="weapons">
 ${[2,3].map((id,i)=>'<figure>'+image(id,t.photos[id-1],'(min-width: 720px) 48vw, 95vw')+'<figcaption><strong>'+ (i ? 'FR (P06)' : 'GM6')+'</strong><span>'+e(t.arsenal[i+3])+'</span></figcaption></figure>').join('')}
 </div></section>
 <section class="gallery-section" id="gallery"><div class="wrap section"><p class="kicker">${e(t.gallery[0])}</p><h2>${e(t.gallery[1])}</h2><div class="gallery">${gallery}</div></div></section>
-<section class="wrap section community"><p class="kicker">${e(t.community[0])}</p><h2>${e(t.community[1])}</h2><p>${e(t.community[2])}</p>${community}</section>
-<section class="android" id="android"><div class="wrap section android-content"><p class="kicker">${e(t.android[0])}</p><h2>${e(t.android[1])}</h2><p data-apk-copy data-ready="${e(t.android[4])}">${e(t.android[2])}</p>
-<button class="button primary" type="button" data-apk-button disabled>${android}<span>${e(t.download)}<span data-apk-soon> · ${e(t.android[3])}</span></span></button>
-</div></section>
+<section class="community"><div class="wrap community-layout"><figure class="operator-portrait"><img src="${p}assets/images/operator.webp" width="344" height="456" alt="" loading="lazy" decoding="async"></figure><div class="community-copy"><p class="kicker">${e(t.community[0])}</p><h2>${e(t.community[1])}</h2><p>${e(t.community[2])}</p>${community}</div></div></section>
+<section class="android" id="android"><div class="wrap section android-content"><div><p class="kicker">${e(t.android[0])}</p><h2>${e(t.android[1])}</h2><p data-apk-copy data-ready="${e(t.android[4])}">${e(t.android[2])}</p>
+<button class="button primary" type="button" data-apk-button disabled>${android}<span>${e(t.download)}<span data-apk-soon> · ${e(t.android[3])}</span></span></button></div><figure class="menu-art"><img src="${p}assets/images/mil-menu.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></figure></div></section>
 </main>
 <footer class="wrap footer"><div>${brand}<p>${e(t.footer)}</p></div><nav aria-label="${e(t.menu)}">${navigation}<a href="${e(youtube)}">YouTube</a></nav></footer>
 <dialog id="viewer" aria-labelledby="viewer-caption"><div class="viewer-layout"><button type="button" data-close aria-label="${e(t.gallery[5])}">×</button><img alt=""><div class="viewer-controls"><button type="button" data-prev aria-label="${e(t.gallery[3])}">‹</button><p id="viewer-caption"></p><button type="button" data-next aria-label="${e(t.gallery[4])}">›</button></div></div></dialog>

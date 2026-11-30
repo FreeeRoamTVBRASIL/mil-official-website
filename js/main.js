@@ -24,6 +24,17 @@
     }
   });
 
+  const picker = document.querySelector('.mode-picker');
+  const modeButtons = [...picker.querySelectorAll('button')];
+  const modePanels = [...document.querySelectorAll('.mode')];
+  const selectMode = selected => {
+    modeButtons.forEach((button, index) => button.setAttribute('aria-pressed', String(index === selected)));
+    modePanels.forEach((panel, index) => panel.hidden = index !== selected);
+  };
+  modeButtons.forEach((button, index) => button.addEventListener('click', () => selectMode(index)));
+  selectMode(0);
+  picker.hidden = false;
+
   const viewer = document.querySelector('#viewer');
   const picture = viewer.querySelector('img');
   const caption = viewer.querySelector('#viewer-caption');
