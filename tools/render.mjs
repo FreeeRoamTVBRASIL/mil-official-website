@@ -23,8 +23,8 @@ for (const lang of Object.keys(languages)) {
     const candidates = [640,1280,...(large ? [1920] : [])].map(width => p+'assets/images/'+id+'-'+width+'.webp '+width+'w').join(', ');
     return '<img src="'+p+'assets/images/'+id+'-1280.webp" srcset="'+candidates+'" sizes="'+sizes+'" alt="'+e(alt)+'" '+(eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"')+'>';
   };
-  const badge = '<img width="109" height="148" src="'+p+'assets/branding/mil.webp" alt="">';
-  const brand = '<a class="brand" href="#top" aria-label="PROJECT MIL">'+badge+'<span>PROJECT MIL</span></a>';
+  const badge = '<img width="359" height="132" src="'+p+'assets/branding/mil-wordmark.webp" alt="PROJECT MIL">';
+  const brand = '<a class="brand" href="#top" aria-label="PROJECT MIL">'+badge+'</a>';
   const navigation = t.nav.map((label,i) => '<a href="#'+anchors[i]+'">'+e(label)+'</a>').join('');
   const cta = '<a class="button primary" href="#android">'+android+e(t.download)+'</a>';
   const community = '<a class="button secondary" href="'+e(youtube)+'">'+e(t.community[3])+'</a>';
@@ -70,12 +70,12 @@ ${brand}
 </div></div></header>
 <main id="content">
 <section class="hero" aria-labelledby="hero-title">
-${image(7,t.heroAlt,'100vw',true)}
-<div class="wrap hero-content"><div class="hero-mark">${badge}<span>FREEROAM ENTERTAINMENT<strong>PROJECT MIL</strong></span></div>
+${image(6,t.photos[5],'100vw',true)}
+<div class="wrap hero-content"><div class="hero-mark">${badge}<span>MODERN INFANTRY LEAGUE</span></div>
 <h1 id="hero-title">${e(t.hero[0])}<br><em>${e(t.hero[1])}</em></h1>
 <p>${e(t.hero[2])}</p><div class="actions">${cta}<a class="button secondary" href="#game">${e(t.hero[3])}</a></div>
 <span class="status">${e(t.status)}</span></div>
-<div class="hero-caption"><div class="wrap">${e(t.place)}</div></div>
+<div class="hero-caption"><div class="wrap"><span>${e(t.photos[5])}</span><span>FREEROAM ENTERTAINMENT</span></div></div>
 </section>
 <section class="wrap section about" id="game"><div class="section-copy"><p class="kicker">${e(t.about[0])}</p><h2>${e(t.about[1])}</h2><p>${e(t.about[2])}</p></div>
 <figure>${image(1,t.photos[0],'(min-width: 850px) 60vw, 100vw')}<figcaption>${e(t.photos[0])}</figcaption></figure></section>
